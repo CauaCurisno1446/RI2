@@ -1,2 +1,5 @@
-# RI2
-About Repositório dedicado à entrega da RI2 da matéria de POO
+# Entrega  — *RI 2*
+
+> Professor: *Gerson da Penha* <br>
+> Aluno: *Cauã Cursino* <br>
+> Turma: 3° ADS
